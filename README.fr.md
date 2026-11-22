@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · **Français** · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Version :** 2.7.3 · **Dernière mise à jour :** 2026-11-20
+**Version :** 2.7.3 · **Dernière mise à jour :** 2026-11-22
 
 Langues de l'interface : **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 
@@ -14,7 +14,7 @@ Guide complet de premiers secours, dans un seul fichier HTML.
 
 ## Présentation
 
-PULS (v2.3.2 dans l'application, mise à jour le 2026-10-19 ; le contenu médical a été vérifié pour la dernière fois le 2026-08-06 et n'a pas fait l'objet d'une nouvelle vérification clinique) est un guide de premiers secours en 8 langues, avec 32 sections et un « Mode Urgence » qui vous guide pas à pas, avec la voix, à travers les gestes. Le contenu est déclaré éducatif, rédigé par l'auteur à partir des lignes directrices de l'ERC, de l'AHA/ILCOR et de l'OMS, **sans validation clinique par un formateur ou un médecin agréé**, et il **ne remplace pas** une formation agréée, un avis médical ou une intervention professionnelle ; en cas d'urgence réelle, appelez le 112.
+PULS (v2.3.2 dans l'application, mise à jour le 2026-11-22 ; le contenu médical a été vérifié pour la dernière fois le 2026-11-22 et n'a pas fait l'objet d'une nouvelle vérification clinique) est un guide de premiers secours en 8 langues, avec 32 sections et un « Mode Urgence » qui vous guide pas à pas, avec la voix, à travers les gestes. Le contenu est déclaré éducatif, rédigé par l'auteur à partir des lignes directrices de l'ERC, de l'AHA/ILCOR et de l'OMS, **sans validation clinique par un formateur ou un médecin agréé**, et il **ne remplace pas** une formation agréée, un avis médical ou une intervention professionnelle ; en cas d'urgence réelle, appelez le 112.
 
 **Langues :** tout le guide (étapes, paragraphes, notes, test d'environ 96 questions, glossaire, étapes du Mode Urgence et guidage vocal, historique, avertissement), ainsi que le titre et la description de la page sont disponibles dans les 8 langues ; le texte exporté de la carte d'urgence (QR/PNG/impression), le résumé de triage copié, les données que vous saisissez (y compris les lignes « Allergies :/Médication : » et le message personnalisé) et les noms propres (TelVerde, 112, SMURD) restent tels quels. Les traductions sont automatiques, non vérifiées par des locuteurs natifs ; **tout le contenu médical traduit (RCP/DAE, étouffement, hémorragie/garrot, choc, anaphylaxie, AVC, infarctus, convulsions, hypoglycémie, hypothermie, brûlures, intoxications, traumatismes, pédiatrie, premiers secours psychologiques, test, glossaire, Mode Urgence) doit être relu par un médecin ou un instructeur agréé**, en particulier les doses et durées (aspirine 300 mg, 20 min de refroidissement, 15–20 min de rinçage des yeux, 5–6 cm, 100–120/min) ; dans la source, « tabletă necoptă » est rendu par « uncoated », probablement une erreur à vérifier. L'application ne remplace ni une formation ni un appel au 112.
 

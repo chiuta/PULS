@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · **Deutsch** · [Magyar](README.hu.md)
 
-**Version:** 2.7.3 · **Zuletzt aktualisiert:** 2026-11-20
+**Version:** 2.7.3 · **Zuletzt aktualisiert:** 2026-11-22
 
 Oberflächensprachen: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 
@@ -14,7 +14,7 @@ Vollständiger Erste-Hilfe-Leitfaden in einer einzigen HTML-Datei.
 
 ## Was es ist
 
-PULS (v2.3.2 in der Anwendung, aktualisiert am 2026-10-19; der medizinische Inhalt wurde zuletzt am 2026-08-06 geprüft und nicht klinisch erneut verifiziert) ist ein Erste-Hilfe-Leitfaden in 8 Sprachen mit 32 Abschnitten und einem „Notfallmodus“, der dich Schritt für Schritt, mit Sprachausgabe, durch die Handgriffe führt. Der Inhalt ist als Bildungsinhalt deklariert, vom Autor auf Grundlage der Leitlinien von ERC, AHA/ILCOR und WHO wiedergegeben, **ohne klinische Validierung durch einen zugelassenen Ausbilder oder Arzt**, und er **ersetzt nicht** einen zugelassenen Kurs, ärztlichen Rat oder professionelles Eingreifen; im echten Notfall wird die 112 angerufen.
+PULS (v2.3.2 in der Anwendung, aktualisiert am 2026-11-22; der medizinische Inhalt wurde zuletzt am 2026-11-22 geprüft und nicht klinisch erneut verifiziert) ist ein Erste-Hilfe-Leitfaden in 8 Sprachen mit 32 Abschnitten und einem „Notfallmodus“, der dich Schritt für Schritt, mit Sprachausgabe, durch die Handgriffe führt. Der Inhalt ist als Bildungsinhalt deklariert, vom Autor auf Grundlage der Leitlinien von ERC, AHA/ILCOR und WHO wiedergegeben, **ohne klinische Validierung durch einen zugelassenen Ausbilder oder Arzt**, und er **ersetzt nicht** einen zugelassenen Kurs, ärztlichen Rat oder professionelles Eingreifen; im echten Notfall wird die 112 angerufen.
 
 **Sprachen:** der gesamte Leitfaden (Schritte, Absätze, Hinweise, der Test mit rund 96 Fragen, Glossar, die Schritte des Notfallmodus und die Sprachführung, Verlauf, Haftungshinweis) sowie Titel und Beschreibung der Seite liegen in den 8 Sprachen vor; der exportierte Text der Notfallkarte (QR/PNG/Druck), die kopierte Triage-Zusammenfassung, deine eigenen Eingaben (einschließlich der Zeilen „Allergien:/Medikation:“ und der eigenen Nachricht) und Eigennamen (TelVerde, 112, SMURD) bleiben unverändert. Die Übersetzungen sind automatisch und nicht von Muttersprachlern geprüft; **alle übersetzten medizinischen Inhalte (HLW/AED, Ersticken, Blutung/Abbinden, Schock, Anaphylaxie, Schlaganfall, Herzinfarkt, Krampfanfälle, Unterzuckerung, Unterkühlung, Verbrennungen, Vergiftungen, Traumata, Pädiatrie, psychologische Erste Hilfe, Test, Glossar, Notfallmodus) müssen von einem Arzt oder einem autorisierten Ausbilder geprüft werden**, besonders die Dosen und Zeiten (Aspirin 300 mg, 20 min Kühlung, 15–20 min Augenspülung, 5–6 cm, 100–120/min); in der Quelle ist „tabletă necoptă“ mit „uncoated“ wiedergegeben, vermutlich ein zu prüfender Fehler. Die App ersetzt weder einen Kurs noch den Anruf unter 112.
 
