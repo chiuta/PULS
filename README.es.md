@@ -71,7 +71,7 @@ Descarga `index.html` y ábrelo en un navegador; la guía funciona sin internet.
 
 ## Licencia
 
-MIT — véase el archivo `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). Las bibliotecas de terceros incluidas en el archivo conservan sus propias licencias (por ejemplo, el generador de códigos QR de Kazuhiko Arase, MIT).
+Apache-2.0 — véase el archivo `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). Las bibliotecas de terceros incluidas en el archivo conservan sus propias licencias (por ejemplo, el generador de códigos QR de Kazuhiko Arase, Apache-2.0).
 
 ## Auditoría
 

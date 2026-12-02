@@ -73,7 +73,7 @@ Download `index.html` and open it in a browser; the guide works without internet
 
 ## License
 
-MIT — see the `LICENSE` file. © 2026 Alexandru-Ionuț Chiuță (Alexio). Third-party libraries included in the file keep their own licenses (for example the QR code generator by Kazuhiko Arase, MIT).
+Apache-2.0 — see the `LICENSE` file. © 2026 Alexandru-Ionuț Chiuță (Alexio). Third-party libraries included in the file keep their own licenses (for example the QR code generator by Kazuhiko Arase, Apache-2.0).
 
 ## Audit
 

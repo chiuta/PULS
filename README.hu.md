@@ -71,7 +71,7 @@ Töltsd le az `index.html` fájlt, és nyisd meg egy böngészőben; az útmutat
 
 ## Licenc
 
-MIT — lásd a `LICENSE` fájlt. © 2026 Alexandru-Ionuț Chiuță (Alexio). A fájlban található harmadik féltől származó könyvtárak megtartják saját licencüket (például Kazuhiko Arase QR-kód-generátora, MIT).
+Apache-2.0 — lásd a `LICENSE` fájlt. © 2026 Alexandru-Ionuț Chiuță (Alexio). A fájlban található harmadik féltől származó könyvtárak megtartják saját licencüket (például Kazuhiko Arase QR-kód-generátora, Apache-2.0).
 
 ## Audit
 
