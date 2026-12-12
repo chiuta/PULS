@@ -1,5 +1,10 @@
 # Jurnal de modificări — PULS
 
+## 2.7.5 — 2026-12-13
+
+- Reparat: generatorul de coduri QR (cardul de urgență) era blocat de politica de securitate a paginii după relicențiere; antetul bibliotecii terțe qrcode-generator (Kazuhiko Arase) își recapătă mențiunea de licență MIT.
+- SEO: adresă canonică pe domeniul propriu, Open Graph și Twitter complete, JSON-LD, robots.txt și sitemap.xml; descrierea paginii scurtată la sub 160 de caractere (textele medicale nu au fost atinse).
+
 ## 2.7.4 — 2026-11-30
 
 fff-kit 1.8.2 + fff-texturi 1.2.0: bara de distribuire strânsă implicit pe orice ecran; «Buy Me a Coffee» apare după câteva minute de utilizare activă, fără să acopere alte elemente; contrast garantat (WCAG) pentru textul de pe texturile fractale.

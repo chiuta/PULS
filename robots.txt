@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://puls.chiuta.ro/sitemap.xml
