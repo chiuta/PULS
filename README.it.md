@@ -71,7 +71,7 @@ Scarica `index.html` e aprilo in un browser; la guida funziona senza internet. S
 
 ## Licenza
 
-Apache-2.0 — vedi il file `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). Le librerie di terze parti incluse nel file mantengono le proprie licenze (per esempio il generatore di codici QR di Kazuhiko Arase, Apache-2.0).
+Apache-2.0 — vedi il file `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). Le librerie di terze parti incluse nel file mantengono le proprie licenze (per esempio il generatore di codici QR di Kazuhiko Arase, MIT).
 
 ## Audit
 
