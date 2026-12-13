@@ -1,5 +1,10 @@
 # Jurnal de modificări — PULS
 
+## Neversionat — 2026-12-13
+
+- Robustețe: câmpurile cardului de urgență importate din fișier sau citite din copia locală sunt limitate la 600 de caractere
+- Teste: tests/card-clamp.test.mjs
+
 ## 2.7.5 — 2026-12-13
 
 - Reparat: generatorul de coduri QR (cardul de urgență) era blocat de politica de securitate a paginii după relicențiere; antetul bibliotecii terțe qrcode-generator (Kazuhiko Arase) își recapătă mențiunea de licență MIT.
