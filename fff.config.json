@@ -1,1 +1,14 @@
-{"egressNote": "Aplicația nu face cereri de rețea. Linkurile către hărți (maps.google.com) și către surse (crucearosie.ro, erc.edu, who.int etc.) se deschid doar dacă le apeși tu."}
+{
+ "egressNote": "Aplicația nu face cereri de rețea. Linkurile către hărți (maps.google.com) și către surse (crucearosie.ro, erc.edu, who.int etc.) se deschid doar dacă le apeși tu.",
+ "quality": {
+  "scores": {
+   "perf": 46,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 92
+  },
+  "date": "2026-12-18",
+  "tool": "Lighthouse 12.8.2",
+  "note": "emulare mobil, rețea 4G încetinită, server local fără compresie"
+ }
+}
