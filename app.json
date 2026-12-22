@@ -23,8 +23,8 @@
     "puls-haptic-v1",
     "puls-lang-v1"
   ],
-  "sizeBytes": 1865154,
-  "sha256": "7a5917fb65c61a36914f0dd7f4069f79904f44bdc01a97bcceb8f3cbd293463b",
+  "sizeBytes": 1866475,
+  "sha256": "839cea50f74e2479e460f36f39e79a43581c16dc053d564d6d4f10a171363a79",
   "csp": {
     "present": true,
     "directives": {
