@@ -23,13 +23,13 @@
     "puls-haptic-v1",
     "puls-lang-v1"
   ],
-  "sizeBytes": 1862716,
-  "sha256": "0678f1e4b206a7981deb8568830af0ee1b803048a72f68823f4dc457e48a4ed2",
+  "sizeBytes": 1865154,
+  "sha256": "7a5917fb65c61a36914f0dd7f4069f79904f44bdc01a97bcceb8f3cbd293463b",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "sha256×12",
+      "script-src": "sha256×13",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data: blob:",
       "media-src": "data: blob:",
