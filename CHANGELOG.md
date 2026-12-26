@@ -1,5 +1,9 @@
 # Jurnal de modificări — PULS
 
+## 2.8.0 — 2026-12-26
+
+- Actualizare automată v2: bara „Este disponibilă o versiune nouă” apare în cele 8 limbi ale interfeței, versiunea nouă se caută la deschidere și la revenirea în filă, iar orice republicare a paginii (nu doar schimbarea numărului de versiune) e detectată; pagina se reîncarcă doar după „Actualizează”.
+
 ## 2.7.5 — 2026-12-13
 
 - Reparat: generatorul de coduri QR (cardul de urgență) era blocat de politica de securitate a paginii după relicențiere; antetul bibliotecii terțe qrcode-generator (Kazuhiko Arase) își recapătă mențiunea de licență MIT.
