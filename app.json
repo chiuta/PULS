@@ -2,7 +2,7 @@
   "schema": 1,
   "slug": "puls",
   "name": "PULS — Ghid complet de prim ajutor",
-  "version": "2.8.1",
+  "version": "2.8.2",
   "updated": "2026-12-27",
   "description": "Ghid off-line de prim ajutor: resuscitare (RCP), sufocare, sângerări, arsuri, șoc anafilactic, AVC și altele. Un singur fișier, fără cont, fără internet.",
   "egress": [],
@@ -23,8 +23,8 @@
     "puls-haptic-v1",
     "puls-lang-v1"
   ],
-  "sizeBytes": 1872907,
-  "sha256": "d6df0633fb325b68fe7983fc90b82c1100376e8ee43855ecaf24d83c7ce84c4e",
+  "sizeBytes": 1882487,
+  "sha256": "9c122aa075fb0c0de93049e3b5b2973f2872cf25d8c83985a62ff735fd8bbe8c",
   "csp": {
     "present": true,
     "directives": {
@@ -83,7 +83,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.4",
+    "version": "1.8.5",
     "modules": [
       "core",
       "store",
